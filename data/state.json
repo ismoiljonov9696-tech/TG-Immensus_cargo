@@ -7,7 +7,7 @@
     "message": "OpenAI /responses → HTTP 429: {\n  \"error\": {\n    \"code\": \"credit_balance_exhausted\",\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"param\": null,\n    \"type\": \"insufficient_quota\"\n  }\n}",
     "at": "2026-11-29T22:02:23+00:00"
   },
-  "alerted_at": "2026-11-29T14:11:58+00:00",
+  "alerted_at": "2026-11-30T02:58:48+00:00",
   "paused": false,
   "balance_usd": 2.1241,
   "last_publish_cost": 0.0903,

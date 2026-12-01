@@ -7,7 +7,7 @@
     "message": "OpenAI /responses → HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"code\": \"expired_secret_key\",\n    \"param\": null\n  },\n  \"status\": 401\n}",
     "at": "2026-12-01T05:33:55+00:00"
   },
-  "alerted_at": "2026-12-01T00:00:51+00:00",
+  "alerted_at": "2026-12-01T14:29:41+00:00",
   "paused": false,
   "balance_usd": 2.1241,
   "last_publish_cost": 0.0903,

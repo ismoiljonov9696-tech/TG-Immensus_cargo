@@ -5,7 +5,7 @@
   "last_error": {
     "stage": "mavzu izlash (1-agent)",
     "message": "OpenAI /responses → HTTP 401: {\n  \"error\": {\n    \"message\": \"Your API key has expired. Create a new API key to continue.\",\n    \"type\": \"invalid_request_error\",\n    \"code\": \"expired_secret_key\",\n    \"param\": null\n  },\n  \"status\": 401\n}",
-    "at": "2026-12-11T07:28:48+00:00"
+    "at": "2026-12-11T15:00:41+00:00"
   },
   "alerted_at": "2026-12-11T10:16:23+00:00",
   "paused": false,

@@ -7,7 +7,7 @@
     "message": "TelegramError: getUpdates: tarmoq xatosi (javob kelmadi, qayta yuborilmadi — takror chiqishning oldini olish uchun): ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
     "at": "2026-12-14T10:54:55+00:00"
   },
-  "alerted_at": "2026-12-13T23:24:12+00:00",
+  "alerted_at": "2026-12-14T12:34:41+00:00",
   "paused": false,
   "balance_usd": 2.1241,
   "last_publish_cost": 0.0903,
